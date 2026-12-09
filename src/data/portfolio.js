@@ -161,17 +161,8 @@ export const portfolioData = {
       description: "Built a secure web portal with SMS OTP sign-in for voice, data, revenue and SIM activation/deregistration reports on an Oracle data warehouse, with role-based tabs, live search, Excel/CSV export and an admin panel.",
       tech: ["Python", "Flask", "Oracle", "JavaScript", "HTML", "CSS"],
       image: "/Project/calldetail.png",
-      demo: "",
+      demo: "https://drive.google.com/drive/folders/1szpoEfH0RkbIuxkGiyjobRyubTtTtTtn",
       github: "https://github.com/anaTuli133/call-detail-portal"
-    },
-    {
-      title: "CDR Log Monitor Dashboard",
-      category: "Real-Time Monitoring System",
-      description: "Built a real-time CDR pipeline monitoring dashboard for Teletalk, tracking file registration, merge, and L1 loading stages across multiple CBS and MSC (Huawei/Nokia) servers via SSH. Features live file-count tracking, IPDR/NTMC/TMS transfer monitoring, auto-refreshing multi-tab UI, and background threads for continuous log parsing.",
-      tech: ["Python", "Flask", "Paramiko (SSH)", "Multithreading", "REST API", "HTML/CSS/JS"],
-      image: "/Project/CDRMonitor.png",
-      demo: "https://drive.google.com/file/d/1u_Hmm5y7Hd2SSuDRYUlL9y36q_NyqYgH/view?usp=drive_link",
-      github: "https://github.com/anaTuli133/cdr-log-monitor"
     },
     {
       title: "MSISDN to IMEI Conversion API",
@@ -210,7 +201,15 @@ export const portfolioData = {
       demo: "https://www.youtube.com/watch?v=Dd0RJEg0hdI",
       github: "https://github.com/anaTuli133"
     },
-
+    {
+      title: "CDR Log Monitor Dashboard",
+      category: "Real-Time Monitoring System",
+      description: "Built a real-time CDR pipeline monitoring dashboard for Teletalk, tracking file registration, merge, and L1 loading stages across multiple CBS and MSC (Huawei/Nokia) servers via SSH. Features live file-count tracking, IPDR/NTMC/TMS transfer monitoring, auto-refreshing multi-tab UI, and background threads for continuous log parsing.",
+      tech: ["Python", "Flask", "Paramiko (SSH)", "Multithreading", "REST API", "HTML/CSS/JS"],
+      image: "/Project/CDRMonitor.png",
+      demo: "https://drive.google.com/file/d/1u_Hmm5y7Hd2SSuDRYUlL9y36q_NyqYgH/view?usp=drive_link",
+      github: "https://github.com/anaTuli133/cdr-log-monitor"
+    },
 
     {
       title: "To-Do App",
