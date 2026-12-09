@@ -143,7 +143,7 @@ export const portfolioData = {
       description: "Built an AI-powered subscriber analytics chatbot for Teletalk Bangladesh featuring natural language querying, ML-based subscriber clustering, bulk MSISDN analysis and campaign recommendation on an offline LAN environment.",
       tech: ["Python", "FastAPI", "Llama 3.2", "Oracle", "Docker", "Uvicorn", "Machine Learning"],
       image: "/Project/SubscriberAnalyticsBot.png",
-      demo: "https://drive.google.com/file/d/1tqgLBefYE9ajIWUTBex8_2jskGxwmx6t/view?usp=drive_link",
+      demo: "",
       github: "https://github.com/anaTuli133/Ai-campaign-bot"
     },
     {
@@ -154,6 +154,15 @@ export const portfolioData = {
       image: "/Project/CDR14.png",
       demo: "https://drive.google.com/file/d/18MloCGevfZkT2BPDgrVzIKVhDziQaKJB/view?usp=sharing",
       github: "https://github.com/anaTuli133/14-column-cdr-time-"
+    },
+     {
+      title: "Call Detail Portal/Master Portal - Flask + Oracle",
+      category: "Full Stack Development",
+      description: "Built a secure web portal with SMS OTP sign-in for voice, data, revenue and SIM activation/deregistration reports on an Oracle data warehouse, with role-based tabs, live search, Excel/CSV export and an admin panel.",
+      tech: ["Python", "Flask", "Oracle", "JavaScript", "HTML", "CSS"],
+      image: "/Project/calldetail.png",
+      demo: "",
+      github: "https://github.com/anaTuli133/call-detail-portal"
     },
     {
       title: "CDR Log Monitor Dashboard",
