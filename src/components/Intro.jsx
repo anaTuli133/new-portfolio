@@ -35,7 +35,7 @@ export const Hero = () => {
           </p>
 
           <div className="mt-10 flex flex-wrap justify-center lg:justify-start gap-3">
-            <a href="/anamikasahacv.pdf" download="anamikasahacv.pdf" className="btn btn-solid">Download CV</a>
+            <a href="/anamikasahacv2.pdf" download="anamikasahacv.pdf" className="btn btn-solid">Download CV</a>
             <a href="#projects" className="btn btn-ghost">View Projects</a>
             <a href="#contact" className="btn btn-ghost">Get In Touch</a>
           </div>
