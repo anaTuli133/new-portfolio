@@ -146,7 +146,6 @@ experience: [
       "Tableau Server",
       "Python",
       "SQL",
-      "Oracle Database",
       "Oracle Data Warehouse",
       "ETL",
       "Data Pipeline Management",
