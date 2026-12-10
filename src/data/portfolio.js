@@ -252,7 +252,7 @@ experience: [
       description: "Enhanced Teletalk's internal CDR investigation system by implementing time-based filtering, Oracle SQL integration, Flask web interface, CSV export and comprehensive testing for telecom data analysis workflows.",
       tech: ["Python", "Flask", "Oracle SQL", "PyQt5", "HTML"],
       image: "/Project/CDR14.png",
-      demo: "https://drive.google.com/file/d/18MloCGevfZkT2BPDgrVzIKVhDziQaKJB/view?usp=sharing",
+      demo: "https://drive.google.com/file/d/1VgLKiM4d--xIJYVX5tzTEhg6nbkXQbvL/view?usp=drive_link",
       github: "https://github.com/anaTuli133/14-column-cdr-time-"
     },
      {
@@ -261,7 +261,7 @@ experience: [
       description: "Built a secure web portal with SMS OTP sign-in for voice, data, revenue and SIM activation/deregistration reports on an Oracle data warehouse, with role-based tabs, live search, Excel/CSV export and an admin panel.",
       tech: ["Python", "Flask", "Oracle", "JavaScript", "HTML", "CSS"],
       image: "/Project/calldetail.png",
-      demo: "https://drive.google.com/drive/folders/1szpoEfH0RkbIuxkGiyjobRyubTtTtTtn",
+      demo: "https://drive.google.com/file/d/1XlkoLsi4boJQS5ajYOTVh6T3sN_6ncfX/view?usp=drive_link",
       github: "https://github.com/anaTuli133/call-detail-portal"
     },
     {
