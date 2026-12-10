@@ -126,7 +126,17 @@ export const certifications = [
       image: "/certificates/robo.jpeg",
       credential: "https://drive.google.com/file/d/1-ED63cTeSvuAB4ZOiCYWTICdU7Lp7wJW/view?usp=drive_link",
 
-    }
+    },
+
+    {
+      title: "Business English Course",
+      organization: "Creative IT Institute",
+      date: "April 2026",
+      description: "Certificate ID: EBE-25121721",
+      image: "/certificates/ebe.jpg",
+      credential: "https://drive.google.com/file/d/1N6fNLNlPYQEIE2uFdmXKxJxsbpVVJHm9/view?usp=drive_link",
+    },
+
   ];
 
 export const qualities = [

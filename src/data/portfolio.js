@@ -2,7 +2,7 @@ export const portfolioData = {
   personal: {
     name: "Anamika Saha",
     title: "Software Engineer & AI Researcher",
-    description: "Computer Science & Engineering graduate with research interests include Artificial Intelligence, Machine Learning, Data Science, Natural Language Processing and Health Informatics. Currently working as a Software Engineer with experience in Business Intelligence, enterprise data operations, Oracle SQL and Full-Stack Development.",
+    description: "Computer Science & Engineering graduate with research interests in Artificial Intelligence, Machine Learning, Data Science, Natural Language Processing, and Health Informatics. Currently working as a BI & Data Platform Engineer with hands-on experience in Enterprise Business Intelligence, Oracle Data Warehousing, ETL processes, Tableau dashboard development, data pipeline operations, and Python-based application development. Experienced in developing data analytics solutions, internal web applications, and ML/LLM-powered systems, with a strong interest in Data Engineering, Applied AI, and intelligent data-driven solutions.",
     email: "anamikatuli28@gmail.com",
     phone: "+880-1833461622",
     location: "Dhaka, Bangladesh",
@@ -14,56 +14,160 @@ export const portfolioData = {
     }
   },
 
-  skills: [
-    {
-      category: "Frontend & Web",
-      icon: "💻",
-      items: ["HTML5", "CSS3", "React.js", "Next.js", "TypeScript", "Tailwind CSS", "Bootstrap"]
-    },
-    {
-      category: "Backend & Cloud",
-      icon: "⚙️",
-      items: ["Node.js", "Express.js", "BashScript", "Flask", "FastAPI", "REST APIs", "Uvicorn", "AWS EC2", "Linux"]
-    },
-    {
-      category: "Programming",
-      icon: "👩🏻‍💻",
-      items: ["Python", "JavaScript", "C++", "C", "Java", "PHP", "SQL"]
-    },
-    {
-      category: "Databases",
-      icon: "🗄️",
-      items: ["MySQL", "MongoDB Atlas", "Oracle SQL", "MS SQL Server", "Firebase"]
-    },
-    {
-      category: "Data & ML",
-      icon: "🤖",
-      items: ["TensorFlow", "Pandas", "NumPy", "Scikit-learn", "PyTorch", "NLP", "Deep Learning"]
-    },
-    {
-      category: "Tools & Design",
-      icon: "🛠️",
-      items: ["Git", "Tableau", "Docker", "Netlify", "Canva", "Figma", "Canva",]
-    }
-  ],
+  
+skills: [
+  {
+    category: "Frontend & Web",
+    icon: "💻",
+    items: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "Bootstrap"
+    ]
+  },
+  {
+    category: "Backend & API Development",
+    icon: "⚙️",
+    items: [
+      "Node.js",
+      "Express.js",
+      "Python",
+      "Flask",
+      "FastAPI",
+      "REST APIs",
+      "Uvicorn",
+      "ASP.NET MVC"
+    ]
+  },
+  {
+    category: "Programming & Scripting",
+    icon: "👩🏻‍💻",
+    items: [
+      "Python",
+      "JavaScript",
+      "C",
+      "C++",
+      "Java",
+      "PHP",
+      "SQL",
+      "Bash Scripting"
+    ]
+  },
+  {
+    category: "Database & Data Warehousing",
+    icon: "🗄️",
+    items: [
+      "Oracle SQL",
+      "Oracle Data Warehouse",
+      "MySQL",
+      "MongoDB Atlas",
+      "Microsoft SQL Server",
+      "Firebase",
+      "ETL",
+      "Data Integration",
+      "Data Validation"
+    ]
+  },
+  {
+    category: "Business Intelligence & Analytics",
+    icon: "📊",
+    items: [
+      "Tableau",
+      "Tableau Server",
+      "BI Reporting",
+      "Dashboard Development",
+      "Data Analytics",
+      "Revenue Analytics",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn"
+    ]
+  },
+  {
+    category: "AI, Machine Learning & NLP",
+    icon: "🤖",
+    items: [
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "NLP",
+      "Deep Learning",
+      "KMeans Clustering",
+      "LLM Integration",
+      "Ollama"
+    ]
+  },
+  {
+    category: "DevOps, Cloud & Tools",
+    icon: "🛠️",
+    items: [
+      "Linux",
+      "AWS EC2",
+      "Cron Jobs",
+      "SSH",
+      "Docker",
+      "Git",
+      "Netlify",
+      "Vercel",
+      "Figma",
+      "Canva"
+    ]
+  }
+],
 
-  experience: [
-    {
-      title: "BI & Data Platform Engineer",
-      company: "Teletalk Bangladesh Ltd. (through Opus Technology Limited)",
-      location: "Gulshan, Dhaka",
-      period: "January 2026 - Present",
-      responsibilities: [
-        "Managed Tableau Server monitoring and BI reporting workflows to support telecom data-driven decision making",
-        "Worked with Oracle databases for tablespace monitoring, SQL validation and data loading using SQL Developer",
-        "Gained working knowledge of Data Warehouse architecture and ETL pipeline processes",
-        "Performed in telecom data analysis, including CDR log monitoring and basic CDR validation",
-        "Automated server maintenance tasks through cron jobs and bash scripting, optimizing pipeline flow and system monitoring"
 
-      ],
-      items: ["Tableau", "Python", "SQL", "Oracle", "Automation", "BashScript", "Data WareHouse", "Web Development"]
-    }
-  ],
+
+experience: [
+  {
+    title: "BI & Data Platform Engineer",
+    company: "Teletalk Bangladesh Ltd. (through Opus Technology Limited)",
+    location: "Gulshan, Dhaka",
+    period: "January 2026 - Present",
+    responsibilities: [
+      "Managed enterprise Business Intelligence operations, including Tableau dashboard development, reporting, and Tableau Server monitoring",
+      "Administered Oracle Data Warehouse operations, including tablespace and partition management, database backup, and recovery",
+      "Handled ETL processing, data transformation, data integration, and data pipeline troubleshooting, including missing data recovery and backlog reprocessing",
+      "Developed Python/Flask-based web portals and internal applications, including CDR Log Monitor Portal, 14 Column CDR Application, MSISDN-to-IMEI Secure API, BTS-Wise Revenue Report Portal, Bank Cash Flow Dashboard, Call Detail Portal, and Corporate Subscriber & Revenue Analytics Portal",
+      "Developed an ML/LLM-based Teletalk Subscriber Analysis Chatbot using Python, FastAPI, Ollama, and KMeans-based subscriber segmentation",
+      "Automated reporting and operational workflows using Python, Bash scripting, cron jobs, and Linux-based automation",
+      "Performed subscriber data analytics, revenue analysis, and regulatory reporting support",
+      "Managed Linux server operations, application deployment, system monitoring, and maintenance",
+      "Collaborated with the LIC, Finance, and Planning & Implementation departments to support cross-functional BI and data operations",
+      "Coordinated BI team activities and contributed to task management, technical presentations, training, and mentoring"
+    ],
+    items: [
+      "Business Intelligence",
+      "Tableau",
+      "Tableau Server",
+      "Python",
+      "SQL",
+      "Oracle Database",
+      "Oracle Data Warehouse",
+      "ETL",
+      "Data Pipeline Management",
+      "Data Analytics",
+      "Flask",
+      "FastAPI",
+      "REST API",
+      "Ollama",
+      "Machine Learning",
+      "Linux",
+      "Bash Scripting",
+      "Cron Jobs",
+      "Automation",
+      "Server Administration",
+      "Web Development",
+      "Revenue Analytics"
+    ]
+  }
+],
+
 
   research: {
     thesis: {
