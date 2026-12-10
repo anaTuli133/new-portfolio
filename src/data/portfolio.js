@@ -252,7 +252,7 @@ experience: [
       description: "Enhanced Teletalk's internal CDR investigation system by implementing time-based filtering, Oracle SQL integration, Flask web interface, CSV export and comprehensive testing for telecom data analysis workflows.",
       tech: ["Python", "Flask", "Oracle SQL", "PyQt5", "HTML"],
       image: "/Project/CDR14.png",
-      demo: "https://drive.google.com/file/d/1VgLKiM4d--xIJYVX5tzTEhg6nbkXQbvL/view?usp=drive_link",
+      demo: "https://drive.google.com/file/d/1VgLKiM4d--xIJYVX5tzTEhg6nbkXQbvL/view?usp=sharing",
       github: "https://github.com/anaTuli133/14-column-cdr-time-"
     },
      {
@@ -261,7 +261,7 @@ experience: [
       description: "Built a secure web portal with SMS OTP sign-in for voice, data, revenue and SIM activation/deregistration reports on an Oracle data warehouse, with role-based tabs, live search, Excel/CSV export and an admin panel.",
       tech: ["Python", "Flask", "Oracle", "JavaScript", "HTML", "CSS"],
       image: "/Project/calldetail.png",
-      demo: "https://drive.google.com/file/d/1XlkoLsi4boJQS5ajYOTVh6T3sN_6ncfX/view?usp=drive_link",
+      demo: "https://drive.google.com/file/d/1VgLKiM4d--xIJYVX5tzTEhg6nbkXQbvL/view?usp=sharing",
       github: "https://github.com/anaTuli133/call-detail-portal"
     },
     {
@@ -270,7 +270,7 @@ experience: [
       description: "Built a production-grade FastAPI service for Teletalk enabling real-time conversion of subscriber numbers (MSISDN) to device identifiers (IMEI), featuring batch processing, HTTP Basic Auth, an interactive web dashboard, and a searchable view over 7.2M+ records via Oracle materialized views.",
       tech: ["Python", "FastAPI", "Oracle SQL", "SQLite", "REST API", "Swagger"],
       image: "/Project/MsisdnImeiAPI.png",
-      demo: "https://drive.google.com/file/d/1WL7__ST38Bk31PEcxgmSJfJ67YiUrSI8/view?usp=drive_link",
+      demo: "https://drive.google.com/file/d/1WL7__ST38Bk31PEcxgmSJfJ67YiUrSI8/view?usp=sharing",
       github: "https://github.com/anaTuli133/msisdn-to-imei"
     },
 
@@ -307,7 +307,7 @@ experience: [
       description: "Built a real-time CDR pipeline monitoring dashboard for Teletalk, tracking file registration, merge, and L1 loading stages across multiple CBS and MSC (Huawei/Nokia) servers via SSH. Features live file-count tracking, IPDR/NTMC/TMS transfer monitoring, auto-refreshing multi-tab UI, and background threads for continuous log parsing.",
       tech: ["Python", "Flask", "Paramiko (SSH)", "Multithreading", "REST API", "HTML/CSS/JS"],
       image: "/Project/CDRMonitor.png",
-      demo: "https://drive.google.com/file/d/1u_Hmm5y7Hd2SSuDRYUlL9y36q_NyqYgH/view?usp=drive_link",
+      demo: "https://drive.google.com/file/d/18KveFfWayw69botZi6thBzq0nbmIADBc/view?usp=sharing",
       github: "https://github.com/anaTuli133/cdr-log-monitor"
     },
 
